@@ -2,19 +2,6 @@
 
 Reproducible Python analysis for the project **A Comparative Statistical Investigation of Physicochemical Properties and Wine Quality**.
 
-## Run in Google Colab
-1. Upload this repository to your GitHub account.
-2. Open `Wine_Quality_Applied_Statistics.ipynb` on GitHub.
-3. Select **Open in Colab** (or use Colab's GitHub tab and paste the notebook URL).
-4. In Colab, run **Runtime → Run all**. The notebook installs its Python packages and reads the two CSV files from `data/`.
-5. After it finishes, download the `outputs/` folder from the Colab session or commit the generated results/figures back to GitHub if you want to preserve them.
-
-## Run locally
-```bash
-python -m pip install -r requirements.txt
-jupyter notebook Wine_Quality_Applied_Statistics.ipynb
-```
-
 ## Repository structure
 - `Wine_Quality_Applied_Statistics.ipynb` — complete Colab/Jupyter notebook.
 - `data/winequality-red.csv` — red wine observations.
@@ -34,5 +21,4 @@ Cortez, P., Cerdeira, A., Almeida, F., Matos, T. and Reis, J. (2009) ‘Modeling
 ## Important methodological note
 The main analyses retain all supplied observations. Exact repeated rows are reported and investigated through a separate deduplication sensitivity analysis; they are not automatically discarded because identical recorded measurements do not prove an erroneous duplicate. Associations are not interpreted causally. Quality is an ordinal score, so OLS is treated as an interpretable approximation rather than an ordinal-response model.
 
-## Academic integrity
-Review, run and understand the notebook yourself. Verify that the generated numerical results match the final report, and disclose AI assistance in accordance with the CMP7205 assessment brief.
+
