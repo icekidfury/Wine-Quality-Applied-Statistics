@@ -1,0 +1,4 @@
+wine_type,n_rows,missing_cells,exact_duplicate_rows,unique_rows
+red,1599,0,240,1359
+white,4898,0,937,3961
+combined,6497,0,1179,5318
