@@ -1,1 +1,1 @@
-# Wine-Quality-Applied-Statistics
+# Wine Quality Applied Statistics
